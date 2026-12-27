@@ -1,1 +1,1 @@
-# Rishika Nigam — Beyond the Known
+# Rishika Nigam 
